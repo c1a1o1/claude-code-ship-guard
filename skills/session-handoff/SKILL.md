@@ -13,3 +13,6 @@ Before closing or compacting a long task, save a short Markdown checkpoint (`.cl
 4. **Hard Constraints** (paths not to edit, security rules, environment quirks).
 
 Never copy secrets, raw logs, or full file dumps into the handoff file.
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-code-ship-guard)*

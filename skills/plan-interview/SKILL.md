@@ -16,3 +16,6 @@ Use this skill whenever a task involves architecture choices, schema changes, pa
 ## Guardrails
 - Do not ask trivia you can inspect directly from the repository.
 - Never start editing until critical ambiguity is resolved.
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-code-ship-guard)*

@@ -20,3 +20,6 @@ Load specialized playbooks only when needed:
 - Planning ambiguous features: `.claude/skills/plan-interview/SKILL.md`
 - Fixing bugs or regressions: `.claude/skills/tdd-surgical-fix/SKILL.md`
 - Long session context handoff: `.claude/skills/session-handoff/SKILL.md`
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-code-ship-guard)*

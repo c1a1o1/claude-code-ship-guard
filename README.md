@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top)
 
 A **compositional Claude Code starter pack** that combines lean `CLAUDE.md` engineering rules, deterministic `PostToolUse` / `Stop` hooks, and three modular `SKILL.md` workflows so shipping changes stays small, verified, and secret-free.
 
@@ -45,3 +46,11 @@ python3 scripts/validate.py
 ```
 
 The validator checks RFC 8259 JSON syntax (zero comments), YAML frontmatter on every `SKILL.md`, and runs `hooks/secret-scan.py` against both clean and secret-bearing test fixtures.
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Claude Skills — claude-code-ship-guard](https://www.freeclaudeskills.top/tool/claude-code-ship-guard)
+- **Browse Category**: [CLAUDE.md & Rules on Free Claude Skills](https://www.freeclaudeskills.top/category/claude-md-rules)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freeclaudeskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Claude Skills](https://www.freeclaudeskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freeclaudeskills.top/submit) · [Custom engineering & integrations](https://www.freeclaudeskills.top/custom-dev)
