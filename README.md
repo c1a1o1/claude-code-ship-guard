@@ -39,6 +39,8 @@ chmod +x /path/to/your-repo/hooks/stop-verify.sh
 cp -r skills /path/to/your-repo/.claude/skills
 ```
 
+> **More in this category:** Browse **106+ free CLAUDE.md & Rules skills** (848+ total in the directory) on [Free Claude Skills](https://www.freeclaudeskills.top/category/claude-md-rules).
+
 ## Verify
 
 ```bash
